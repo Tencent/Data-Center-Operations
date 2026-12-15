@@ -1,0 +1,23 @@
+# PyCharm project settings
+/.idea/
+
+# Editor files
+.vscode/
+.idea/
+__pycache__
+mytest.py
+nBrokerBiz.log
+nBrokerCore.log
+venv
+#test*
+*.log*
+*.yml*
+private.env
+.cache
+.DS_Store
+build
+dist
+*.egg-info
+
+# testt
+tests/output
